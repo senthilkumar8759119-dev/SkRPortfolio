@@ -1147,19 +1147,23 @@
         <!-- Horizontal Scrolling Gallery with 3D Tilt -->
         <div id="cert-rail" class="cert-rail flex gap-6 overflow-x-auto pb-6 snap-x snap-mandatory reveal">
           <!-- Cert 1 -->
-          <div class="cert-tilt snap-start shrink-0 w-[85vw] sm:w-[390px] rounded-3xl p-7 flex flex-col justify-between min-h-[250px]">
-            <div class="flex items-center justify-between">
-              <span class="font-mono text-xs uppercase tracking-widest text-cyan-400">Apr 2026 &middot; Grade: Excellent</span>
-              <i data-lucide="award" class="w-6 h-6 text-cyan-400"></i>
-            </div>
-            <div class="my-6">
-              <h3 class="text-xl font-bold text-slate-50 leading-snug">Cloud Computing and DevOps Course (3 Months)</h3>
-              <p class="text-sm text-cyan-300 mt-1.5">ACTE Technologies</p>
-            </div>
-            <div class="pt-4 border-t border-slate-800/80 font-mono text-xs text-slate-400">
-              Certificate No. 00258BAN2610
-            </div>
-          </div>
+         <!-- Cert 1 (ACTE Technologies) -->
+<div class="cert-tilt snap-start shrink-0 w-[85vw] sm:w-[390px] rounded-3xl p-7 flex flex-col justify-between min-h-[250px]">
+  <div class="flex items-center justify-between">
+    <span class="font-mono text-xs uppercase tracking-widest text-cyan-400">Sep 2026 &middot; Grade: Excellent</span>
+    <i data-lucide="award" class="w-6 h-6 text-cyan-400"></i>
+  </div>
+  <div class="my-6">
+    <h3 class="text-xl font-bold text-slate-50 leading-snug">Cloud Computing and DevOps Course (3 Months)</h3>
+    <p class="text-sm text-cyan-300 mt-1.5">ACTE Technologies</p>
+  </div>
+  <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between font-mono text-xs text-slate-400">
+    <span>Cert No. 00258BAN2610</span>
+    <button type="button" data-cert-img="acte-cert.jpeg" data-cert-title="Cloud Computing and DevOps — ACTE Technologies" class="inline-flex items-center gap-1.5 text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+      <i data-lucide="eye" class="w-3.5 h-3.5"></i> View
+    </button>
+  </div>
+</div>
 
           <!-- Cert 2 -->
           <div class="cert-tilt snap-start shrink-0 w-[85vw] sm:w-[390px] rounded-3xl p-7 flex flex-col justify-between min-h-[250px]">
@@ -1177,19 +1181,23 @@
           </div>
 
           <!-- Cert 3 (Enriched from Internship Completion Certificate) -->
-          <div class="cert-tilt snap-start shrink-0 w-[85vw] sm:w-[390px] rounded-3xl p-7 flex flex-col justify-between min-h-[250px]">
-            <div class="flex items-center justify-between">
-              <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">Aug 2025 &middot; Internship Completion</span>
-              <i data-lucide="badge-check" class="w-6 h-6 text-emerald-400"></i>
-            </div>
-            <div class="my-6">
-              <h3 class="text-xl font-bold text-slate-50 leading-snug">Cloud Computing Internship Completion Certificate</h3>
-              <p class="text-sm text-emerald-300 mt-1.5">Shahar Technologies (OPC) Pvt. Ltd.</p>
-            </div>
-            <div class="pt-4 border-t border-slate-800/80 font-mono text-xs text-slate-400">
-              Product Development Dept &middot; Madurai Office
-            </div>
-          </div>
+         <!-- Cert 3 (Shahar Technologies) -->
+<div class="cert-tilt snap-start shrink-0 w-[85vw] sm:w-[390px] rounded-3xl p-7 flex flex-col justify-between min-h-[250px]">
+  <div class="flex items-center justify-between">
+    <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">Aug 2025 &middot; Internship Completion</span>
+    <i data-lucide="badge-check" class="w-6 h-6 text-emerald-400"></i>
+  </div>
+  <div class="my-6">
+    <h3 class="text-xl font-bold text-slate-50 leading-snug">Cloud Computing Internship Completion Certificate</h3>
+    <p class="text-sm text-emerald-300 mt-1.5">Shahar Technologies (OPC) Pvt. Ltd.</p>
+  </div>
+  <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between font-mono text-xs text-slate-400">
+    <span>Product Development Dept</span>
+    <button type="button" data-cert-img="shahar-cert.jpeg" data-cert-title="Cloud Computing Internship — Shahar Technologies" class="inline-flex items-center gap-1.5 text-emerald-300 hover:text-emerald-200 underline underline-offset-4">
+      <i data-lucide="eye" class="w-3.5 h-3.5"></i> View
+    </button>
+  </div>
+</div>
 
           <!-- Cert 4 -->
           <div class="cert-tilt snap-start shrink-0 w-[85vw] sm:w-[390px] rounded-3xl p-7 flex flex-col justify-between min-h-[250px]">
@@ -1372,12 +1380,12 @@
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = "Senthilkumar_R_Resume.pdf";
+        a.download = "Senthilkumar_R.pdf";
         document.body.appendChild(a);
         a.click();
         a.remove();
         setTimeout(() => URL.revokeObjectURL(url), 4000);
-        showToast("Downloading Senthilkumar_R_Resume.pdf");
+        showToast("Downloading Senthilkumar_R.pdf");
       } catch (e) {
         showToast("Unable to trigger PDF download here.");
       }
